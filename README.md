@@ -9,10 +9,11 @@ Aplikasi Windows 10/11 untuk membuat video loop panjang (sampai 12 jam) dari vid
 
 ## Cara Memasang
 
-1. Klik kanan file zip → **Extract All...**, lalu ekstrak **seluruh isi zip** ke satu folder, misalnya `D:\Aplikasi\VideoLoop`.
+1. Klik kanan file zip → **Extract All...**, lalu ekstrak **seluruh isi zip** ke satu folder, misalnya `D:\Aplikasi`.
+   Zip sudah berisi folder `VideoLoop`, jadi hasilnya `D:\Aplikasi\VideoLoop\VideoLoop.exe`.
    - Jangan membuka aplikasi langsung dari dalam zip.
    - Jangan di `C:\Program Files`: pengaturan aplikasi disimpan di folder aplikasi.
-2. Buka folder hasil ekstrak, lalu jalankan **VideoLoop.exe**.
+2. Buka folder `D:\Aplikasi\VideoLoop`, lalu jalankan **VideoLoop.exe**.
 
 ## Peringatan Windows SmartScreen
 
