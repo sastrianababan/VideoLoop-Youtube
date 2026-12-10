@@ -5,7 +5,7 @@ Aplikasi Windows 10/11 untuk membuat video loop panjang (sampai 12 jam) dari vid
 ## Cara Mengunduh
 
 1. Buka halaman [Releases](https://github.com/sastrianababan/VideoLoop-Youtube/releases/latest).
-2. Di bagian **Assets**, klik file `VideoLoop-v1.2.zip` (nomor versinya bisa lebih baru).
+2. Di bagian **Assets**, klik file `VideoLoop-v1.2.1.zip` (nomor versinya bisa lebih baru).
 
 ## Cara Memasang
 
